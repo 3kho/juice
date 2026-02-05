@@ -29,7 +29,7 @@
     "html2canvas": "^1.4.1",
     "next": "15.1.6",
     "pdfkit": "^0.16.0",
-    "pnpm": "^10.4.0",
+    "pnpm": "^10.28.2",
     "react": "^18.2.0",
     "react-confetti": "^6.2.2",
     "react-device-detect": "^2.2.3",
